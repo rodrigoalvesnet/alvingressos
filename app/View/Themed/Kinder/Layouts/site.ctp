@@ -34,7 +34,8 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.3.0/ekko-lightbox.css" rel="stylesheet">
 
     <?php
-    echo $this->Html->meta('icon');
+    // Favicon com nome próprio: o nginx da hospedagem intercepta /favicon.ico na raiz pública
+    echo $this->Html->meta('icon', '/theme/Kinder/img/kinderpark-icon.ico?v=1');
 
     echo $this->Html->css(array(
         'bootstrap.min',
